@@ -1,0 +1,9 @@
+{
+  "name": "Classy-Cash AI Finance Super App",
+  "description": "A luxury 30-module AI-powered financial intelligence super-platform featuring advanced wealth management, multi-modal analysis, and neural language link built by Team Hustle.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
